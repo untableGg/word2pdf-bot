@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pdf
+*.log
+config.py
+.env
+bot.log
+nohup.out
+venv/
